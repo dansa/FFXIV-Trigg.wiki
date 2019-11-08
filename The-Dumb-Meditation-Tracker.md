@@ -45,7 +45,7 @@ The process of moving these things is quite straightforward,
 1. Right click the element and Save changes.
 1. Save the Action and the Trigger
 1. **Enter `/e !gosam` into the FFXIV chat or simply swap in/out of the Samurai job to apply your changes.**  
-A visual representation of the process can be seen here - [Link](https://gfycat.com/generoustatteredafricanparadiseflycatcher)
+A visual representation of the process can be seen **here **- [Link](https://gfycat.com/generoustatteredafricanparadiseflycatcher)
 
 **I STRONGLY advice that you do not touch the width/height of the gauges as the placement of the stack elements will likely dis-align**
 
