@@ -9,9 +9,8 @@
 **The Dumb Monker Suite** - Readme  
 &ensp;A suite centered around faux-combo rings, which are intended to advice you on what steps to take in your rotation.
 
-**The Dumb Meditation Tracker** - Readme  
+**The Dumb Meditation Tracker** - **[Readme](https://github.com/dansa/FFXIV-Trigg/wiki/The-Dumb-Meditation-Tracker)**  
 &ensp;A (pretty) simple visual/audial aid for the new Meditate stacks samurai gained in 5.1
-&ensp;If you have any questions, feedback or problems, drop me a message on discord @dansa#5509.
 
 ***
 
