@@ -6,11 +6,13 @@
 ***
 
 ### Currently released Triggers/Suites
-**The Dumb Monker Suite** - Readme  
+**The Dumb Monker Suite** - Readme page will come when I'm bored enough to write it
 &ensp;A suite centered around faux-combo rings, which are intended to advice you on what steps to take in your rotation.
 
 **The Dumb Meditation Tracker** - **[Readme](https://github.com/dansa/FFXIV-Trigg/wiki/The-Dumb-Meditation-Tracker)**  
 &ensp;A (pretty) simple visual/audial aid for the new Meditate stacks samurai gained in 5.1
+
+**Continued Continuation** - **[Readme](#)**  
 
 ***
 
