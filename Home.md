@@ -15,5 +15,5 @@
 ***
 
 ### Other resources
-**Trigger installation guide** - TBD
+**Trigger installation guide** - TBD  
 &ensp;Basic walk-through on installing my triggers.
