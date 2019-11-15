@@ -32,7 +32,7 @@ The commands for the Meditation Tracker are the following.
 ***
 
 ### Setup  
-> &ensp; First off, if you are clueless on how to install triggers on Triggernometry, please reference this guide - **[Link](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#how-do-i-import-a-trigger-into-triggernometry)**
+> &ensp; First off, if you are clueless on how to install triggers on Triggernometry, please reference this guide - **[Link](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#how-do-i-import-a-trigger-into-triggernometry)** (the XML link is on the top of this page.)
 
 **1 - Settings**, Assuming you have the trigger installed into Triggernometry, the first thing you want to do is open up the Settings Trigger.  
  The settings are changed by opening up the actions and setting either **1**, or **0** in the Expression fields.
