@@ -12,7 +12,7 @@
 **The Dumb Meditation Tracker** - **[Readme](https://github.com/dansa/FFXIV-Trigg/wiki/The-Dumb-Meditation-Tracker)**  
 &ensp;A (pretty) simple visual/audial aid for the new Meditate stacks samurai gained in 5.1
 
-**Continued Continuation** - **[Readme](#)**  
+**Continued Continuation** - SOONTM **[Readme](#)**  
 
 ***
 
