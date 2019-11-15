@@ -3,6 +3,15 @@
 
 > https://raw.githubusercontent.com/dansa/FFXIV-Trigg/master/Triggers/Meditation%20Tracker/Meditate.xml
 
+### Table of Contents
+* **[Features](#features)**  
+* **[Usage](#usage)**  
+* **[Setup](#setup)** 
+
+
+***
+ 
+
 ### Features
 The Meditation Tracker is quite self explanatory in the sense that it keeps track of your Meditation stacks in a better way than showing them in the buff bar.
 Currently the features implemented are
@@ -38,6 +47,8 @@ The commands for the Meditation Tracker are the following.
 **2 - Moving things**, I have tried to make moving things around as painless as possible.  
 &ensp;There are three elements you should move to suit your HUD Layout, and they are all inside the Setup Trigger.
 ![Things to move](https://raw.githubusercontent.com/dansa/FFXIV-Trigg/master/docs/screens/medimoving.png)  
+**You only have to move the three elements listed above, the rest will adjust accordingly to the position of those.**
+
 The process of moving these things is quite straightforward, 
 1. Open up the action of the element you want to move
 1. Press the big "Use visual guide for placement" button
