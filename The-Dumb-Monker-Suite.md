@@ -1,5 +1,6 @@
 ## The Dumb Monker Suite
 
+> **Download/Installation link:**  
 > https://raw.githubusercontent.com/dansa/FFXIV-Trigg/master/Triggers/Monk%20Suite/The%20Dumb%20Monker%20Suite%2054%20Update.xml
 
 ### Table of Contents
